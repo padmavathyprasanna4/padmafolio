@@ -25,14 +25,14 @@ const Home = () => {
             Let's Talk
           </Link>
 
-          {/* Downloads CV */}
-          <a
-            href="public/assets/Padmavathy_Gangadaran_LatestResume.pdf"
-            download="Padmavathy_Gangadaran_LatestResume.pdf"
-            className="btn btn-outline-light ms-3"
-          >
-            Download CV
-          </a>
+{/* Downloads CV */}
+<a
+  href="/assets/Padmavathy_Gangadaran_LatestResume.pdf"
+  download="Padmavathy_Gangadaran_LatestResume.pdf"
+  className="btn btn-outline-light ms-3"
+>
+  Download CV
+</a>
         </div>
       </div>
     </section>
